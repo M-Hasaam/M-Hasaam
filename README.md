@@ -134,8 +134,9 @@ Software Engineering student at **FAST-NUCES Islamabad (CGPA 3.77/4.00)** and **
 | **Quick Escapes** | Full-stack travel rental and escape booking application with real-time accommodation search, automated client billing, and schedule management. | MongoDB · Express · React · Node.js · Tailwind CSS | [Live](https://quickescapesglobal.com/) |
 | **Orafile** | Collaborative 3D file sharing portal featuring interactive WebGL scene visualization, secure user authorization, and high-speed asset transfer. | React · Node.js · Three.js · MongoDB · Express · WebGL | [Live](https://www.orafile.com/) |
 | **Quick Holidays** | Vacation package booking platform integrating custom itinerary generation, backoffice CRM logic, and automated payment/email notifications. | MongoDB · Express · React · Node.js · n8n | [Live](https://www.quickholidays.co.uk/) |
-| **AI Recipe Generator** | Mobile application backend leveraging vision AI for automated fridge ingredient recognition, dietary filtering, and recipe generation. | Express.js · OpenAI GPT API · Vision AI · REST APIs | [Repo](https://github.com/M-Hasaam/AI-Recipe-Public) |
+| **SnapChef API** | Production-ready culinary backend leveraging OpenAI Vision and LLMs for smart fridge ingredient detection, Taste DNA profiling, and personalized recipe generation. | Node.js · Express.js · OpenAI Vision & GPT · MongoDB · Redis · Cloudinary | [Repo](https://github.com/M-Hasaam/SnapChef_API) |
 | **Prime Innovators** | Verified open-source talent network platform utilizing AI complexity scoring for contribution evaluation and GitHub OAuth authentication. | Next.js · React · AI Proof Layer · GitHub API | [Live](https://primeinnovators.org/) |
+
 
 ---
 
