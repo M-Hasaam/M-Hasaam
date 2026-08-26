@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  🎓 <b>FAST-NUCES Islamabad (3.77 CGPA)</b> &nbsp;•&nbsp; 
+  🎓 <b>FAST-NUCES Islamabad</b> &nbsp;•&nbsp; 
   🌍 <b>Shipped Production Apps Globally</b> &nbsp;•&nbsp; 
   ⚡ <b>Full-Stack & AI Automation</b>
 </p>
