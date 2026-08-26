@@ -150,9 +150,9 @@ Software Engineering student at **FAST-NUCES Islamabad (CGPA 3.77/4.00)** and **
 
 <br/>
 
-<p align="center">
+<!-- <p align="center">
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=M-Hasaam&theme=tokyo-night&area=true&hide_border=true&radius=16" alt="Contribution Activity Graph" />
-</p>
+</p> -->
 
 ---
 
