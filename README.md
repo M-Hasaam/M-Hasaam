@@ -25,7 +25,7 @@
 
 # About Me
 
-Software Engineering student at **FAST-NUCES Islamabad (CGPA 3.77/4.00)** and **Full-Stack Software Engineer** specializing in **AI-driven automation solutions** and production web architectures for international clients and global business platforms.
+Software Engineering student at **FAST-NUCES Islamabad** and **Full-Stack Software Engineer** specializing in **AI-driven automation solutions** and production web architectures for international clients and global business platforms.
 
 - **AI & Client Automation:** Designing custom AI operations assistants, RAG pipelines, n8n automation workflows, and OpenAI-powered features tailored for client business platforms.
 - **Full-Stack Architecture:** Proficient in building robust, high-performance web systems using **Next.js**, **NestJS**, **TypeScript**, **PostgreSQL**, **Redis**, and **Node.js**.
